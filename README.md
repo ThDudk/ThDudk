@@ -1,8 +1,8 @@
 ## Hiiiiiiiiiiiiii
 
-I'm Michael (He/Him), a CSc student at UVic looking to learn and refine my skills. 
+My name is Michael (He/Him), a CSc student at UVic looking to learn and refine my skills. 
 
-You can contact me at shrewd.94-fill@icloud.com ( this forwards to my real email <: )
+You can contact me at michael.d.aspinall@icloud.com
 
 >[!TIP]
 > If you're a UVic student, you should subscribe to my UVicEvents calendar. It's updated regularly thanks to my [UVic Important Dates Parser](https://github.com/ThDudk/UvicImportantDatesParser). To do so, just open the link below or subscribe in your calendar app. [[Learn More](https://nocal.app/help/ics-and-subscriptions/subscribe-to-calendar-by-url)]
@@ -34,12 +34,12 @@ My current project is a Nonogram Duo, an online and local multiplayer game where
 
 # Web Development
 
-## [IPA Practice](https://github.com/ThDudk/IPASoundPractice) [\(website\)](https://thdudk.github.io/IPASoundPractice/) — JS / HTML / CSS
+## [IPA Practice](https://github.com/ThDudk/IPASoundPractice) — [\(website\)](https://thdudk.github.io/IPASoundPractice/) — JS / HTML / CSS
 - Web app created to help LING students (my girlfriend) ear train.
 
 <img width="1076" height="650" alt="Screenshot 2026-11-27 at 1 35 36 PM" src="https://github.com/user-attachments/assets/c772c6cc-1d65-42ad-8e04-ef8bb2710ff4" />
 
-## [Simple Morse](https://github.com/ThDudk/SimpleMorse) [\(website\)](https://thdudk.github.io/SimpleMorse/) — JS / HTML / CSS
+## [Simple Morse](https://github.com/ThDudk/SimpleMorse) — [\(website\)](https://thdudk.github.io/SimpleMorse/) — JS / HTML / CSS
 - Web app created to help users learn Morse code through practice. 
 
 <img width="1064" height="624" alt="Screenshot 2026-10-28 at 1 36 47 PM" src="https://github.com/user-attachments/assets/aa5143cd-b791-4db0-ad6b-06c8ddb38eb9" />
