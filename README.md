@@ -34,12 +34,12 @@ My current project is a Nonogram Duo, an online and local multiplayer game where
 
 # Web Development
 
-## [IPA Practice](https://thdudk.github.io/IPASoundPractice/) — JS / HTML / CSS
+## [IPA Practice](https://github.com/ThDudk/IPASoundPractice) [\(website\)](https://thdudk.github.io/IPASoundPractice/) — JS / HTML / CSS
 - Web app created to help LING students (my girlfriend) ear train.
 
 <img width="1076" height="650" alt="Screenshot 2026-11-27 at 1 35 36 PM" src="https://github.com/user-attachments/assets/c772c6cc-1d65-42ad-8e04-ef8bb2710ff4" />
 
-## [Simple Morse](https://github.com/ThDudk/SimpleMorse) — JS / HTML / CSS
+## [Simple Morse](https://github.com/ThDudk/SimpleMorse) [\(website\)](https://thdudk.github.io/SimpleMorse/) — JS / HTML / CSS
 - Web app created to help users learn Morse code through practice. 
 
 <img width="1064" height="624" alt="Screenshot 2026-10-28 at 1 36 47 PM" src="https://github.com/user-attachments/assets/aa5143cd-b791-4db0-ad6b-06c8ddb38eb9" />
