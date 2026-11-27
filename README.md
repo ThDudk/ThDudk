@@ -30,19 +30,19 @@ My current project is a Nonogram Duo, an online and local multiplayer game where
 - Game made in a team of 4 as a part of the UVic Game Development Club. 
 - It's a 2d sidescroller where you play a crow trying to steal treasure, slowly upgrading until you can steal the king's crown.
 
-<img width="3456" height="1925" alt="image" src="https://github.com/user-attachments/assets/8aad5f77-87d2-4864-8e28-ad1bdfc30c2e" />
+<img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/8aad5f77-87d2-4864-8e28-ad1bdfc30c2e" />
 
 # Web Development
 
 ## [IPA Practice](https://github.com/ThDudk/IPASoundPractice) — [\(website\)](https://thdudk.github.io/IPASoundPractice/) — JS / HTML / CSS
 - Web app created to help LING students (my girlfriend) ear train.
 
-<img width="1076" height="650" alt="Screenshot 2026-11-27 at 1 35 36 PM" src="https://github.com/user-attachments/assets/c772c6cc-1d65-42ad-8e04-ef8bb2710ff4" />
+<img style="width:50%; height:auto;" alt="Screenshot 2026-11-27 at 1 35 36 PM" src="https://github.com/user-attachments/assets/c772c6cc-1d65-42ad-8e04-ef8bb2710ff4" />
 
 ## [Simple Morse](https://github.com/ThDudk/SimpleMorse) — [\(website\)](https://thdudk.github.io/SimpleMorse/) — JS / HTML / CSS
 - Web app created to help users learn Morse code through practice. 
 
-<img width="1064" height="624" alt="Screenshot 2026-10-28 at 1 36 47 PM" src="https://github.com/user-attachments/assets/aa5143cd-b791-4db0-ad6b-06c8ddb38eb9" />
+<img style="width:50%; height:auto;" alt="Screenshot 2026-10-28 at 1 36 47 PM" src="https://github.com/user-attachments/assets/aa5143cd-b791-4db0-ad6b-06c8ddb38eb9" />
 
 # Some Other Cool Things I've Worked On:
 - [Conway's Game of Life](https://github.com/ThDudk/conways-game-of-life-made-with-bevy_ecs_tilemap) — Bevy ECS / Rust
