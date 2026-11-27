@@ -11,7 +11,11 @@ You can contact me at michael.d.aspinall@icloud.com
 >
 > This calendar is regularly updated thanks to my [UVic Important Dates Parser](https://github.com/ThDudk/UvicImportantDatesParser).
 
+# Current project
+
 My current project is a Nonogram Duo, an online and local multiplayer game where you solve nonogram puzzles together with your friends.
+
+I will add more information here as development progresses <:
 
 # Past projects
 
