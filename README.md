@@ -51,6 +51,7 @@ I will add more information here as development progresses <:
 <img style="width:50%; height:auto;" alt="Screenshot 2026-10-28 at 1 36 47 PM" src="https://github.com/user-attachments/assets/aa5143cd-b791-4db0-ad6b-06c8ddb38eb9" />
 
 # Some Other Cool Things I've Worked On:
+- [Convert Apple Journals to Obsidian Files](https://github.com/ThDudk/convertAppleJournalsToObsidian) — Rust
 - [Conway's Game of Life](https://github.com/ThDudk/conways-game-of-life-made-with-bevy_ecs_tilemap) — Bevy ECS / Rust
 - [Propositional Logic Parser](https://github.com/ThDudk/Logic-Parser) — Swift
 - [Console TicTacToe](https://github.com/ThDudk/SwiftTicTacToe) — Swift
