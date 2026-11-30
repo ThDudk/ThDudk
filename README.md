@@ -29,8 +29,6 @@ I will add more information here as development progresses <:
 
 <img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/8aad5f77-87d2-4864-8e28-ad1bdfc30c2e" />
 
-# Web Development
-
 ## [Simple Morse](https://github.com/ThDudk/SimpleMorse) — [\(website\)](https://thdudk.github.io/SimpleMorse/) — JS / HTML / CSS
 - Web app created to help users learn Morse code through practice. 
 
