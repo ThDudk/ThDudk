@@ -2,15 +2,6 @@
 
 My name is Michael (He/Him), a CSc student at UVic looking to learn and refine my skills. 
 
-You can contact me at michael.d.aspinall@icloud.com
-
->[!TIP]
-> I have a calendar of important UVic dates! To subscribe to it, just open the link below or subscribe in your calendar app. [[Learn More](https://nocal.app/help/ics-and-subscriptions/subscribe-to-calendar-by-url)]
->
-> webcal://p168-caldav.icloud.com/published/2/MzA0Mjg2Njc3MzA0Mjg2NkdYPudjvFbiPigDs-Zb2DtCzQO7bqU9XTdCI996E9b9AflYGtmc5bys-fX6_bUNQ0R9rmvvY6FN0NYJE7TJ1bg
->
-> This calendar is regularly updated thanks to my [UVic Important Dates Parser](https://github.com/ThDudk/UvicImportantDatesParser).
-
 # Current project
 
 My current project is a Nonogram Duo, an online and local multiplayer game where you solve nonogram puzzles together with your friends.
@@ -58,3 +49,10 @@ I will add more information here as development progresses <:
 - [Budget Crossy Road](https://github.com/ThDudk/Budget-Crossy-Road) — Unity / C#
 - [Simple Trees](https://github.com/ThDudk/simple-trees) — Java
 - [UVic Important Dates Parser](https://github.com/ThDudk/UvicImportantDatesParser) — Python
+
+>[!TIP]
+> I have a calendar of important UVic dates! To subscribe to it, just open the link below or subscribe in your calendar app. [[Learn More](https://nocal.app/help/ics-and-subscriptions/subscribe-to-calendar-by-url)]
+>
+> webcal://p168-caldav.icloud.com/published/2/MzA0Mjg2Njc3MzA0Mjg2NkdYPudjvFbiPigDs-Zb2DtCzQO7bqU9XTdCI996E9b9AflYGtmc5bys-fX6_bUNQ0R9rmvvY6FN0NYJE7TJ1bg
+>
+> This calendar is regularly updated thanks to my [UVic Important Dates Parser](https://github.com/ThDudk/UvicImportantDatesParser).
