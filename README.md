@@ -31,11 +31,6 @@ I will add more information here as development progresses <:
 
 # Web Development
 
-## [IPA Practice](https://github.com/ThDudk/IPASoundPractice) — [\(website\)](https://thdudk.github.io/IPASoundPractice/) — JS / HTML / CSS
-- Web app created to help LING students (my girlfriend) ear train.
-
-<img style="width:50%; height:auto;" alt="Screenshot 2026-11-27 at 1 35 36 PM" src="https://github.com/user-attachments/assets/c772c6cc-1d65-42ad-8e04-ef8bb2710ff4" />
-
 ## [Simple Morse](https://github.com/ThDudk/SimpleMorse) — [\(website\)](https://thdudk.github.io/SimpleMorse/) — JS / HTML / CSS
 - Web app created to help users learn Morse code through practice. 
 
